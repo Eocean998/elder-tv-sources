@@ -1,13 +1,13 @@
 {
- "version": 1,
- "updatedAt": "2026-12-30 22:55",
+ "version": 2,
+ "updatedAt": "2026-12-30 23:53",
  "note": "老人电视官方直播清单：只收录广电官网公开直播页/公开流。改完推送到 GitHub 后，用户重开应用即自动更新。",
  "channels": [
   {
    "name": "CCTV-1 综合",
    "pages": [
-    "https://www.yangshipin.cn/tv/home?pid=600001859",
-    "https://tv.cctv.com/live/cctv1/"
+    "https://tv.cctv.com/live/cctv1/",
+    "https://www.yangshipin.cn/tv/home?pid=600001859"
    ],
    "streams": []
   },
@@ -37,16 +37,16 @@
   {
    "name": "CCTV-5 体育",
    "pages": [
-    "https://www.yangshipin.cn/tv/home?pid=600001818",
-    "https://tv.cctv.com/live/cctv5/"
+    "https://tv.cctv.com/live/cctv5/",
+    "https://www.yangshipin.cn/tv/home?pid=600001818"
    ],
    "streams": []
   },
   {
    "name": "CCTV-5+ 体育赛事",
    "pages": [
-    "https://www.yangshipin.cn/tv/home?pid=600001817",
-    "https://tv.cctv.com/live/cctv5plus/"
+    "https://tv.cctv.com/live/cctv5plus/",
+    "https://www.yangshipin.cn/tv/home?pid=600001817"
    ],
    "streams": []
   },
