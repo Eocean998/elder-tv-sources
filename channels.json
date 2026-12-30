@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-30 22:55",
+ "note": "老人电视官方直播清单：只收录广电官网公开直播页/公开流。改完推送到 GitHub 后，用户重开应用即自动更新。",
+ "channels": [
+  {
+   "name": "CCTV-1 综合",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600001859",
+    "https://tv.cctv.com/live/cctv1/"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-2 财经",
+   "pages": [
+    "https://tv.cctv.com/live/cctv2/",
+    "https://www.yangshipin.cn/tv/home?pid=600001800"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-3 综艺",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600001801"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-4 中文国际",
+   "pages": [
+    "https://tv.cctv.com/live/cctv4/",
+    "https://www.yangshipin.cn/tv/home?pid=600001814"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-5 体育",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600001818",
+    "https://tv.cctv.com/live/cctv5/"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-5+ 体育赛事",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600001817",
+    "https://tv.cctv.com/live/cctv5plus/"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-6 电影",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600001802"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-7 国防军事",
+   "pages": [
+    "https://tv.cctv.com/live/cctv7/",
+    "https://www.yangshipin.cn/tv/home?pid=600004092"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-8 电视剧",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600001803"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-9 纪录",
+   "pages": [
+    "https://tv.cctv.com/live/cctvjilu/",
+    "https://www.yangshipin.cn/tv/home?pid=600004078"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-10 科教",
+   "pages": [
+    "https://tv.cctv.com/live/cctv10/",
+    "https://www.yangshipin.cn/tv/home?pid=600001805"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-11 戏曲",
+   "pages": [
+    "https://tv.cctv.com/live/cctv11/",
+    "https://www.yangshipin.cn/tv/home?pid=600001806"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-12 社会与法",
+   "pages": [
+    "https://tv.cctv.com/live/cctv12/",
+    "https://www.yangshipin.cn/tv/home?pid=600001807"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-13 新闻",
+   "pages": [
+    "https://tv.cctv.com/live/cctv13/",
+    "https://www.yangshipin.cn/tv/home?pid=600001811"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-14 少儿",
+   "pages": [
+    "https://tv.cctv.com/live/cctvchild/",
+    "https://www.yangshipin.cn/tv/home?pid=600001809"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-15 音乐",
+   "pages": [
+    "https://tv.cctv.com/live/cctv15/",
+    "https://www.yangshipin.cn/tv/home?pid=600001815"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-16 奥林匹克",
+   "pages": [
+    "https://tv.cctv.com/live/cctv16/",
+    "https://www.yangshipin.cn/tv/home?pid=600098637"
+   ],
+   "streams": []
+  },
+  {
+   "name": "CCTV-17 农业农村",
+   "pages": [
+    "https://tv.cctv.com/live/cctv17/",
+    "https://www.yangshipin.cn/tv/home?pid=600001810"
+   ],
+   "streams": []
+  },
+  {
+   "name": "湖南卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002475"
+   ],
+   "streams": []
+  },
+  {
+   "name": "浙江卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002520"
+   ],
+   "streams": [
+    {
+     "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/720p.m3u8",
+     "referer": "https://www.cztv.com/"
+    }
+   ]
+  },
+  {
+   "name": "江苏卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002521"
+   ],
+   "streams": []
+  },
+  {
+   "name": "东方卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002483"
+   ],
+   "streams": []
+  },
+  {
+   "name": "北京卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002309"
+   ],
+   "streams": []
+  },
+  {
+   "name": "广东卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002485"
+   ],
+   "streams": []
+  },
+  {
+   "name": "深圳卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002481"
+   ],
+   "streams": []
+  },
+  {
+   "name": "山东卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002513"
+   ],
+   "streams": []
+  },
+  {
+   "name": "天津卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600152137"
+   ],
+   "streams": []
+  },
+  {
+   "name": "安徽卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002532"
+   ],
+   "streams": []
+  },
+  {
+   "name": "湖北卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002508"
+   ],
+   "streams": []
+  },
+  {
+   "name": "四川卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002516"
+   ],
+   "streams": []
+  },
+  {
+   "name": "重庆卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002531"
+   ],
+   "streams": []
+  },
+  {
+   "name": "河南卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002525"
+   ],
+   "streams": []
+  },
+  {
+   "name": "河北卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002493"
+   ],
+   "streams": []
+  },
+  {
+   "name": "辽宁卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002505"
+   ],
+   "streams": []
+  },
+  {
+   "name": "黑龙江卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002498"
+   ],
+   "streams": []
+  },
+  {
+   "name": "吉林卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=610007058"
+   ],
+   "streams": []
+  },
+  {
+   "name": "山西卫视",
+   "pages": [
+    "https://www.sxrtv.com/tv/"
+   ],
+   "streams": []
+  },
+  {
+   "name": "江西卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002503"
+   ],
+   "streams": []
+  },
+  {
+   "name": "东南卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002484"
+   ],
+   "streams": []
+  },
+  {
+   "name": "贵州卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002490"
+   ],
+   "streams": []
+  },
+  {
+   "name": "云南卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600190402"
+   ],
+   "streams": []
+  },
+  {
+   "name": "广西卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002509"
+   ],
+   "streams": []
+  },
+  {
+   "name": "海南卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600002506"
+   ],
+   "streams": []
+  },
+  {
+   "name": "新疆卫视",
+   "pages": [
+    "https://www.yangshipin.cn/tv/home?pid=600152138"
+   ],
+   "streams": []
+  }
+ ]
+}
